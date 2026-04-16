@@ -1,0 +1,17 @@
+spring:
+    application:
+        name: book-mcp-server
+    ai:
+        mcp:
+            server:
+                name: bookMcpServer
+                version: 1.0.0
+                enabled: true
+                type: SYNC
+    jpa:
+        database-platform: org.hibernate.dialect.PostgreSQLDialect
+        hibernate:
+            ddl-auto: update
+        show-sql: false
+    profiles:
+        active: local

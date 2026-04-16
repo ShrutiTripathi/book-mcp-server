@@ -1,0 +1,19 @@
+server:
+    port: 9091
+
+logging:
+    file:
+        name: logs/local/BookMCPServer.log
+    level:
+        org:
+            springframework:
+                ai: DEBUG
+        com:
+            ninja: DEBUG
+
+spring:
+    datasource:
+        url: jdbc:postgresql://localhost:5432/book_db
+        username: postgres
+        password: admin
+        driver-class-name: org.postgresql.Driver
