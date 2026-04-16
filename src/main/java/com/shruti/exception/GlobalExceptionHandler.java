@@ -1,7 +1,7 @@
-package com.ninja.exception;
+package com.shruti.exception;
 
-import com.ninja.dto.RequestError;
-import com.ninja.dto.ErrorField;
+import com.shruti.dto.RequestError;
+import com.shruti.dto.ErrorField;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.http.HttpStatus;

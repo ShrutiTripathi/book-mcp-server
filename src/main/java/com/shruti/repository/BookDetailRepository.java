@@ -1,6 +1,6 @@
-package com.ninja.repository;
+package com.shruti.repository;
 
-import com.ninja.entity.BookDetail;
+import com.shruti.entity.BookDetail;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.data.jpa.repository.Query;
 import org.springframework.data.repository.query.Param;

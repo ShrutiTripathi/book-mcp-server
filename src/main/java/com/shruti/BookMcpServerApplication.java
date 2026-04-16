@@ -1,7 +1,7 @@
-package com.ninja;
+package com.shruti;
 
-import com.ninja.service.BookService;
-import com.ninja.service.ReadingListService;
+import com.shruti.service.BookService;
+import com.shruti.service.ReadingListService;
 import org.springframework.ai.tool.ToolCallbackProvider;
 import org.springframework.ai.tool.method.MethodToolCallbackProvider;
 import org.springframework.boot.SpringApplication;

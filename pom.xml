@@ -11,7 +11,7 @@
         <relativePath/>
     </parent>
 
-    <groupId>com.ninja</groupId>
+    <groupId>com.shruti</groupId>
     <artifactId>book-mcp-server</artifactId>
     <version>0.0.1-SNAPSHOT</version>
     <name>book-mcp-server</name>

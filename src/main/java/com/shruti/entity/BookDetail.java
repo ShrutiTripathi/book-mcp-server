@@ -1,4 +1,4 @@
-package com.ninja.entity;
+package com.shruti.entity;
 
 import jakarta.persistence.*;
 import lombok.Data;

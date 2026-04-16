@@ -1,9 +1,9 @@
-package com.ninja.service;
+package com.shruti.service;
 
-import com.ninja.entity.Book;
-import com.ninja.entity.BookDetail;
-import com.ninja.repository.BookDetailRepository;
-import com.ninja.repository.BookRepository;
+import com.shruti.entity.Book;
+import com.shruti.entity.BookDetail;
+import com.shruti.repository.BookDetailRepository;
+import com.shruti.repository.BookRepository;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.ai.tool.annotation.Tool;

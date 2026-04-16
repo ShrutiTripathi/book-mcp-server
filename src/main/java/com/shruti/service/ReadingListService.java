@@ -1,7 +1,7 @@
-package com.ninja.service;
+package com.shruti.service;
 
-import com.ninja.entity.ReadingList;
-import com.ninja.repository.ReadingListRepository;
+import com.shruti.entity.ReadingList;
+import com.shruti.repository.ReadingListRepository;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.ai.tool.annotation.Tool;

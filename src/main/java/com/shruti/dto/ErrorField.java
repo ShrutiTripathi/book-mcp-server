@@ -1,4 +1,4 @@
-package com.ninja.dto;
+package com.shruti.dto;
 
 import lombok.AllArgsConstructor;
 import lombok.Data;
